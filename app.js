@@ -1,4 +1,4 @@
-const DATA_SHEET_ID = "1xJKVKJuKoW703zhj84WV-PWNcxfgKDUJ5tVPYOhaMK0";
+const DATA_SHEET_ID = "1xJKVKJuKoW703zhj84WV-PWNcxfgKDUJ5tVPYOhaMK";
 
 const SHEET_URLS = {
   students:
@@ -9,7 +9,7 @@ const SHEET_URLS = {
     "https://docs.google.com/spreadsheets/d/e/2PACX-1vRdf1qwjctJqC-DKZGLUcgI256rn3FqeE4ZOnbdwgEr2APCBaenlEJQUX00r6KtcGXbMAxgwoEjiTiF/pub?gid=429299684&single=true&output=csv",
 };
 
-const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxH-wwETufNHZBx3QnP8ECQfE__YL53G52RCi8_-_OEfX932JFWF7kgn3etH6BETI7_ag/exec";
+const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbw8WS7fRmLS-SnYkp36jX4AixuuwYSG7YjHxYlszRLW5jYHHUftGKDpz-Dw-UsPJMlROA/exec";
 const STORAGE_KEY = "perekodan-pbd-records";
 let records = [];
 let currentSelections = {};
