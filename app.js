@@ -1,4 +1,4 @@
-const DATA_SHEET_ID = "1xJKVKJuKoW703zhj84WV-PWNcxfgKDUJ5tVPYOhaMK";
+const DATA_SHEET_ID = "1xJKVKJuKoW703zhj84WV-PWNcxfgKDUJ5tVPYOhaMK0";
 
 const SHEET_URLS = {
   students:

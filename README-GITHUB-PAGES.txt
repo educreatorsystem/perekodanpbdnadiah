@@ -1,12 +1,12 @@
 PEREKODAN PBD - GitHub Pages Ready
 
-Fail ini telah dikemaskini dengan set data baharu 32.
+Fail ini telah dikemaskini dengan set data baharu 40.
 
-SHEET ID: 1DIt4uGm1p-Pw6NzITVbaQe05bsa60Phu3dseySeJbIs
-URL APPSCRIPT: https://script.google.com/macros/s/AKfycbwLmbLx4IfErO5SJbl39eLTyhJ0rLhnYlXLR_c9GJyfsD_Utun1v-FJnuHg_t2TPe2B_Q/exec
-CSV NAMA MURID: https://docs.google.com/spreadsheets/d/e/2PACX-1vR1LT-LX4_oaF7ZD5OXHLteu7SLPsZ1QuuucXtKxlTFmikvmZxrpADP6-XGf8yEWFyCt3oVkbP3LArD/pub?gid=1626540029&single=true&output=csv
-CSV SUBJEK, SP DAN SK: https://docs.google.com/spreadsheets/d/e/2PACX-1vR1LT-LX4_oaF7ZD5OXHLteu7SLPsZ1QuuucXtKxlTFmikvmZxrpADP6-XGf8yEWFyCt3oVkbP3LArD/pub?gid=0&single=true&output=csv
-CSV KEMAHIRAN: https://docs.google.com/spreadsheets/d/e/2PACX-1vR1LT-LX4_oaF7ZD5OXHLteu7SLPsZ1QuuucXtKxlTFmikvmZxrpADP6-XGf8yEWFyCt3oVkbP3LArD/pub?gid=429299684&single=true&output=csv
+SHEET ID: 1xJKVKJuKoW703zhj84WV-PWNcxfgKDUJ5tVPYOhaMK0
+URL APPSCRIPT: https://script.google.com/macros/s/AKfycbw8WS7fRmLS-SnYkp36jX4AixuuwYSG7YjHxYlszRLW5jYHHUftGKDpz-Dw-UsPJMlROA/exec
+CSV NAMA MURID: https://docs.google.com/spreadsheets/d/e/2PACX-1vRdf1qwjctJqC-DKZGLUcgI256rn3FqeE4ZOnbdwgEr2APCBaenlEJQUX00r6KtcGXbMAxgwoEjiTiF/pub?gid=1626540029&single=true&output=csv
+CSV SUBJEK, SP DAN SK: https://docs.google.com/spreadsheets/d/e/2PACX-1vRdf1qwjctJqC-DKZGLUcgI256rn3FqeE4ZOnbdwgEr2APCBaenlEJQUX00r6KtcGXbMAxgwoEjiTiF/pub?gid=0&single=true&output=csv
+CSV KEMAHIRAN: https://docs.google.com/spreadsheets/d/e/2PACX-1vRdf1qwjctJqC-DKZGLUcgI256rn3FqeE4ZOnbdwgEr2APCBaenlEJQUX00r6KtcGXbMAxgwoEjiTiF/pub?gid=429299684&single=true&output=csv
 
 Cara publish GitHub Pages:
 1. Extract ZIP ini dahulu.
@@ -21,8 +21,3 @@ Nota:
 - Tiada GitHub Actions workflow dimasukkan.
 - Gunakan Deploy from a branch untuk elakkan ralat Jekyll action.
 - Jika paparan masih data lama, tekan Ctrl + Shift + R selepas publish.
-
-
-KEMASKINI DATA 39:
-SHEET ID: 1xJKVKJuKoW703zhj84WV-PWNcxfgKDUJ5tVPYOhaMK
-URL APPSCRIPT: https://script.google.com/macros/s/AKfycbw8WS7fRmLS-SnYkp36jX4AixuuwYSG7YjHxYlszRLW5jYHHUftGKDpz-Dw-UsPJMlROA/exec
